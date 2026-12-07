@@ -1,0 +1,521 @@
+<!DOCTYPE html>
+
+<html lang="en">
+<head>
+<meta content="noindex, nofollow" name="robots"/><meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1" name="viewport"/>
+<title>Module 5 Slides · Why Does the Septuagint Matter?</title>
+<link href="https://fonts.googleapis.com" rel="preconnect"/>
+<link crossorigin="" href="https://fonts.gstatic.com" rel="preconnect"/>
+<link href="https://fonts.googleapis.com/css2?family=EB+Garamond:wght@400;600&amp;display=swap" rel="stylesheet"/>
+<style>
+/* My Style: black, white, cyan. Near-black stage for presenting, white reading page for the student guide. */
+:root{
+  --ink:#050505;--cyan:#20A9ED;--blue:#0877AB;--white:#FFFFFF;--card:#F7F8FA;--callout:#EDF8FF;
+  --text:#202124;--slate:#555D65;--border:#DFE3E7;--pale:#D8DDE1;--warn:#C2410C;--ok:#0F8A5F;
+  --font-body:Arial,Helvetica,sans-serif;
+  --font-gr:"EB Garamond","Palatino Linotype",Palatino,"Times New Roman",serif;
+  --bg:var(--ink);--fg:var(--pale);--fg-strong:#FFFFFF;--panel:#101317;--panel-line:#262c33;--muted:#9AA4AE;--link:var(--cyan);
+  color-scheme:dark;
+}
+body[data-mode="guide"]{
+  --bg:var(--white);--fg:var(--text);--fg-strong:var(--ink);--panel:var(--card);--panel-line:var(--border);--muted:var(--slate);--link:var(--blue);
+  color-scheme:light;
+}
+*{box-sizing:border-box;}
+html,body{margin:0;padding:0;}
+body{background:var(--bg);color:var(--fg);font-family:var(--font-body);font-size:18px;line-height:1.65;}
+a{color:var(--link);}
+.gr{font-family:var(--font-gr);font-size:1.15em;}
+h1,h2,h3{color:var(--fg-strong);margin:0;text-wrap:balance;}
+:focus-visible{outline:3px solid var(--cyan);outline-offset:2px;}
+
+.mast{background:var(--ink);color:var(--pale);border-bottom:4px solid var(--cyan);}
+.mast-in{max-width:1180px;margin:0 auto;padding:18px 20px;display:flex;flex-wrap:wrap;gap:14px 24px;align-items:center;justify-content:space-between;}
+.mast h1{font-size:clamp(22px,3.4vw,34px);font-weight:900;text-transform:uppercase;letter-spacing:-.02em;color:#fff;line-height:1.1;}
+.mast .kicker{font-size:13px;font-weight:700;letter-spacing:.12em;text-transform:uppercase;color:var(--cyan);margin-bottom:4px;}
+.mast .meta{font-size:14px;color:var(--pale);}
+.mast button{font:inherit;font-size:15px;font-weight:700;padding:9px 16px;border-radius:6px;border:1px solid var(--cyan);background:var(--cyan);color:var(--ink);cursor:pointer;}
+
+main{max-width:1180px;margin:0 auto;padding:24px 20px 90px;}
+
+/* stops */
+.stop{display:none;}
+body[data-mode="presenter"] .stop.active,body[data-mode="notes"] .stop.active{display:block;}
+body[data-mode="guide"] .stop{display:block;padding:34px 0;border-top:1px solid var(--border);}
+body[data-mode="guide"] .stop:first-of-type{border-top:0;}
+.eyebrow{font-size:13px;font-weight:700;letter-spacing:.12em;text-transform:uppercase;color:var(--cyan);margin:0 0 6px;}
+body[data-mode="guide"] .eyebrow{color:var(--blue);}
+.stop h2{font-size:clamp(28px,4.4vw,48px);font-weight:900;letter-spacing:-.02em;line-height:1.08;margin-bottom:6px;}
+body[data-mode="guide"] .stop h2{font-size:clamp(24px,3.2vw,32px);}
+.rule{width:64px;height:4px;background:var(--cyan);margin:14px 0 22px;border:0;}
+.lede{font-size:clamp(18px,2.2vw,24px);max-width:62ch;color:var(--fg-strong);margin:0 0 18px;}
+body[data-mode="guide"] .lede{font-size:19px;color:var(--fg);}
+p{margin:0 0 14px;max-width:70ch;}
+.cols{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:18px;}
+.cols3{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:16px;}
+.panel{background:var(--panel);border:1px solid var(--panel-line);border-radius:6px;padding:16px 18px;}
+.panel h3{font-size:18px;margin-bottom:6px;}
+.panel p:last-child{margin-bottom:0;}
+.tag{display:inline-block;font-size:12px;font-weight:700;letter-spacing:.08em;text-transform:uppercase;color:var(--cyan);margin-bottom:4px;}
+body[data-mode="guide"] .tag{color:var(--blue);}
+.panel.hi{border-color:var(--cyan);box-shadow:inset 0 0 0 1px var(--cyan);}
+.callout{border-left:4px solid var(--cyan);background:#0b1217;color:var(--pale);padding:14px 18px;border-radius:0 6px 6px 0;margin:18px 0;max-width:74ch;}
+body[data-mode="guide"] .callout{background:var(--callout);color:var(--text);}
+.callout strong{color:#fff;}
+body[data-mode="guide"] .callout strong{color:var(--ink);}
+.ask{font-size:clamp(20px,2.6vw,28px);font-weight:700;color:#fff;border-left:4px solid var(--cyan);padding:4px 0 4px 18px;margin:18px 0;max-width:34ch;line-height:1.3;}
+body[data-mode="guide"] .ask{color:var(--ink);font-size:21px;max-width:60ch;}
+ul,ol{margin:0 0 14px;padding-left:22px;max-width:70ch;}
+li{margin-bottom:6px;}
+.quote{border-left:4px solid var(--cyan);background:#0b1217;padding:14px 18px;border-radius:0 6px 6px 0;margin:16px 0;max-width:74ch;}
+body[data-mode="guide"] .quote{background:var(--callout);}
+.quote p{font-size:clamp(19px,2.3vw,25px);font-weight:700;color:#fff;line-height:1.35;margin:0 0 8px;}
+body[data-mode="guide"] .quote p{color:var(--ink);font-size:20px;}
+.quote cite{display:block;font-style:normal;font-size:14px;line-height:1.45;color:var(--muted);}
+.small{font-size:15px;color:var(--muted);}
+
+/* reading cards: three witnesses side by side */
+.wit{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:14px;margin:6px 0 16px;}
+.wit .panel .says{font-size:clamp(18px,2vw,23px);font-weight:700;color:var(--fg-strong);line-height:1.3;margin:4px 0 6px;}
+.wit .panel .says mark{background:var(--cyan);color:var(--ink);padding:0 4px;border-radius:3px;}
+.wit .panel .says .gap{display:inline-block;border:2px dashed var(--warn);color:var(--warn);border-radius:3px;padding:0 6px;font-size:.8em;vertical-align:1px;}
+.wit .panel .who{font-size:14px;color:var(--muted);}
+
+/* depth chart */
+.depth{display:flex;flex-direction:column;gap:8px;max-width:760px;}
+.tier{display:grid;grid-template-columns:120px 1fr;gap:12px;align-items:stretch;}
+.tier .rank{font-size:13px;font-weight:700;letter-spacing:.1em;text-transform:uppercase;color:var(--muted);display:flex;align-items:center;}
+.tier .row{display:flex;flex-wrap:wrap;gap:8px;}
+.tier .row span{flex:1 1 160px;padding:12px 14px;border:1px solid var(--panel-line);border-radius:6px;background:var(--panel);font-weight:700;color:var(--fg-strong);}
+.tier.top .row span{background:var(--cyan);border-color:var(--cyan);color:var(--ink);}
+.tier .row span small{display:block;font-weight:400;font-size:13px;opacity:.8;}
+
+/* timeline */
+.time{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:10px;margin:8px 0 16px;}
+.time div{border-top:4px solid var(--panel-line);padding:10px 4px 0;}
+.time div.hi{border-top-color:var(--cyan);}
+.time b{display:block;color:var(--fg-strong);font-size:17px;}
+.time span{font-size:15px;color:var(--muted);}
+
+/* tables */
+.tablewrap{overflow-x:auto;margin:10px 0 18px;}
+table{border-collapse:collapse;width:100%;min-width:560px;font-size:16px;}
+th,td{text-align:left;padding:10px 12px;border-bottom:1px solid var(--panel-line);vertical-align:top;}
+th{font-size:13px;letter-spacing:.08em;text-transform:uppercase;color:var(--muted);}
+td:first-child{font-weight:700;color:var(--fg-strong);}
+.yes{color:var(--cyan);font-weight:700;}
+body[data-mode="guide"] .yes{color:var(--blue);}
+
+/* exercise */
+.case{padding:14px 18px;border:1px solid var(--panel-line);border-radius:6px;background:var(--panel);margin-bottom:12px;}
+.case p{margin-bottom:10px;}
+.case button{font:inherit;font-size:14px;font-weight:700;padding:7px 12px;border-radius:6px;border:1px solid var(--cyan);background:transparent;color:var(--cyan);cursor:pointer;}
+body[data-mode="guide"] .case button{color:var(--blue);border-color:var(--blue);}
+.case .ans{display:none;margin-top:10px;padding-top:10px;border-top:1px solid var(--panel-line);}
+.case.open .ans{display:block;}
+.case .ans p:last-child{margin-bottom:0;}
+
+/* audience nav: no numbers, no clock */
+.anav{position:fixed;right:16px;bottom:14px;display:flex;gap:6px;opacity:.35;transition:opacity .2s;}
+.anav:hover,.anav:focus-within{opacity:1;}
+.anav button{font:inherit;font-size:14px;font-weight:700;padding:7px 12px;border-radius:6px;border:1px solid var(--panel-line);background:var(--panel);color:var(--fg-strong);cursor:pointer;}
+body[data-mode="guide"] .anav{display:none;}
+
+/* notes */
+.notes{display:none;}
+.nbar{display:none;}
+body[data-mode="notes"] .mast,body[data-mode="notes"] .anav{display:none;}
+body[data-mode="notes"] .nbar{display:flex;flex-wrap:wrap;gap:10px 16px;align-items:center;justify-content:space-between;margin-bottom:16px;position:sticky;top:0;background:var(--bg);padding:10px 0;border-bottom:1px solid var(--panel-line);z-index:2;}
+.dots{display:flex;gap:6px;flex-wrap:wrap;}
+.dots button{width:34px;height:34px;border-radius:6px;border:1px solid var(--panel-line);background:var(--panel);color:var(--fg);font:inherit;font-size:14px;font-weight:700;cursor:pointer;}
+.dots button[aria-current="step"]{background:var(--cyan);border-color:var(--cyan);color:var(--ink);}
+.ctrl{display:flex;gap:8px;align-items:center;}
+.ctrl button{font:inherit;font-size:15px;font-weight:700;padding:9px 16px;border-radius:6px;border:1px solid var(--panel-line);background:var(--panel);color:var(--fg-strong);cursor:pointer;}
+.ctrl button.primary{background:var(--cyan);border-color:var(--cyan);color:var(--ink);}
+.ctrl button:disabled{opacity:.4;cursor:default;}
+.tleft{font-size:28px;font-weight:900;color:#fff;font-variant-numeric:tabular-nums;min-width:3.4ch;}
+.tleft.late{color:var(--warn);}
+.conn{font-size:13px;font-weight:700;padding:7px 10px;border-radius:6px;border:1px dashed var(--warn);color:var(--warn);white-space:nowrap;}
+.conn.ok{border:1px solid var(--cyan);background:var(--cyan);color:var(--ink);}
+.nextup{display:none;}
+body[data-mode="notes"] .nextup{display:block;margin:0 0 10px;font-size:15px;color:var(--muted);}
+body[data-mode="notes"] .nextup strong{color:var(--cyan);}
+body[data-mode="notes"] .stop.active > *:not(.notes):not(.eyebrow):not(h2){display:none;}
+body[data-mode="notes"] .stop h2{font-size:clamp(26px,3.6vw,40px);}
+body[data-mode="notes"] .notes{display:block;margin-top:14px;border:1px solid var(--panel-line);border-radius:6px;background:#0b0e12;padding:14px 18px;}
+.notes h3{font-size:14px;letter-spacing:.12em;text-transform:uppercase;color:var(--cyan);margin-bottom:8px;}
+.notes .slot{font-size:15px;color:var(--muted);margin-bottom:8px;}
+.notes ul{font-size:21px;line-height:1.55;margin-bottom:0;}
+.notes li b{color:#fff;}
+.pad{display:none;}
+body[data-mode="notes"] .pad{display:block;margin-top:18px;}
+.pad textarea{width:100%;min-height:110px;font:inherit;font-size:17px;line-height:1.5;padding:10px 12px;border-radius:6px;border:1px solid var(--panel-line);background:#0b0e12;color:#fff;resize:vertical;}
+.pad label{font-size:13px;font-weight:700;letter-spacing:.1em;text-transform:uppercase;color:var(--muted);}
+
+.guide-only{display:none;}
+body[data-mode="guide"] .guide-only{display:block;}
+footer{display:none;}
+body[data-mode="guide"] footer{display:block;max-width:1180px;margin:0 auto;padding:0 20px 60px;font-size:14px;color:var(--muted);}
+footer ul{padding-left:18px;}
+
+@media (max-width:820px){
+  .cols,.cols3,.wit,.time{grid-template-columns:1fr;}
+  .tier{grid-template-columns:1fr;gap:4px;}
+  body{font-size:17px;}
+}
+@media (prefers-reduced-motion:no-preference){
+  .stop.active{animation:in .18s ease-out;}
+  @keyframes in{from{opacity:.6;transform:translateY(4px);}to{opacity:1;transform:none;}}
+}
+</style>
+</head>
+<body data-mode="presenter">
+<header class="mast">
+<div class="mast-in">
+<div>
+<div class="kicker">Foundations of the Septuagint · Module 5 Slides</div>
+<h1>Why does the Septuagint matter?</h1>
+<div class="meta">Slides from Live Call 6, November 30, 2026 · Use Back and Next or the arrow keys</div>
+</div>
+
+</div>
+</header>
+<main>
+
+
+<!-- 1 -->
+<section class="stop active" data-time="0:00 to 2:00" data-title="Why bother?" id="s1">
+<p class="eyebrow">Opening question</p>
+<h2>If the Hebrew is the Old Testament, why study a translation?</h2>
+<hr class="rule"/>
+<div class="ask">If you can read the Hebrew, or trust a translation made from it, what is left for the Septuagint to do?</div>
+<p class="lede">After four modules of complexity, some of you may be thinking, “Okay, I’m done with the Septuagint.” That is the question I put to Dr. Lanier, and Chapter 5 answers it.</p>
+<div class="callout"><strong>The plan for today.</strong> Two reasons the Septuagint matters for studying the Old Testament, then four real places where it shows up in your own Bible’s footnotes.</div>
+
+</section>
+<!-- 2 -->
+<section class="stop" data-time="2:00 to 4:00" data-title="Hebrew first" id="s2">
+<p class="eyebrow">Where Lanier stands</p>
+<h2>The Hebrew comes first</h2>
+<hr class="rule"/>
+<p class="lede">Lanier is clear that the main place to study the Old Testament is the Hebrew. He is not trying to replace it with the Greek.</p>
+<div class="cols">
+<div class="panel"><span class="tag">Not his view</span><h3>Replace the Hebrew</h3><p>Some Protestants and, of course, Eastern Orthodox Christians give the Greek a primary place. Lanier says plainly he is not in that school.</p></div>
+<div class="panel hi"><span class="tag">His view</span><h3>The Hebrew is where God inspired the Old Testament</h3><p>The final chapter of the book makes that case. So the question is what the Greek adds for someone who holds that view.</p></div>
+</div>
+<div class="cols3" style="margin-top:18px">
+<div class="panel"><span class="tag">Reason one</span><h3>Earliest commentary</h3><p>How the first translators understood the Hebrew.</p></div>
+<div class="panel"><span class="tag">Reason two</span><h3>Textual criticism</h3><p>Evidence for what the Hebrew said before our medieval manuscripts.</p></div>
+<div class="panel"><span class="tag">The “0.5”</span><h3>It is fun</h3><p>Reading a familiar passage in another language makes you notice it again.</p></div>
+</div>
+
+</section>
+<!-- 3 -->
+<section class="stop" data-time="4:00 to 6:00" data-title="Commentary" id="s3">
+<p class="eyebrow">Reason one</p>
+<h2>Every translation is an interpretation</h2>
+<hr class="rule"/>
+<p class="lede">You cannot drop a Hebrew word into a spreadsheet and get the right Greek word out. To translate, you have to decide what the text means.</p>
+<div class="cols">
+<div class="panel"><span class="tag">From about 200 BC</span><h3>The first Jewish translation</h3><p>The Septuagint is the earliest surviving record of how Jewish readers understood their Scriptures, long before any church father wrote a commentary on the Psalms.</p></div>
+<div class="panel"><span class="tag">Read it like a commentary</span><h3>With a critical eye</h3><p>A commentator you love can still be wrong. Lanier says the same goes for the Septuagint: sometimes persuasive, sometimes not, always worth hearing.</p></div>
+</div>
+<div class="ask">Who here has noticed two English Bibles translating the same verse differently? That is interpretation at work.</div>
+
+</section>
+<!-- 4 -->
+<section class="stop" data-time="6:00 to 9:00" data-title="Genesis 1:2" id="s4">
+<p class="eyebrow">Commentary in action</p>
+<h2>Genesis 1:2: “formless” or “invisible”?</h2>
+<hr class="rule"/>
+<div class="cols">
+<div class="panel"><span class="tag">Hebrew</span><h3><i>tohu wa-bohu</i></h3><p>Usually translated “without form and void” or “formless and empty.” Hebrew scholars still debate what the two words mean exactly.</p></div>
+<div class="panel hi"><span class="tag">Septuagint</span><h3>“Invisible and unformed”</h3><p><span class="gr">ἀόρατος καὶ ἀκατασκεύαστος</span>. The second word carries the sense of “unprepared” or “not yet furnished.”</p></div>
+</div>
+<div class="quote"><p>“I don’t know if they got it right, but… that’s at least information that we can use.”</p><cite>Greg Lanier, Module 5 lecture.</cite></div>
+<div class="ask">Read the rest of verse 2. Why might an ancient reader think the earth was “invisible”?</div>
+
+</section>
+<!-- 5 -->
+<section class="stop" data-time="9:00 to 10:00" data-title="Exodus 3:14" id="s5">
+<p class="eyebrow">A second data point</p>
+<h2>Exodus 3:14: what is God’s name?</h2>
+<hr class="rule"/>
+<div class="cols">
+<div class="panel"><span class="tag">Hebrew, in most English Bibles</span><h3>“I am who I am”</h3><p>Many versions add a footnote: “I will be what I will be.” The Hebrew can be taken more than one way.</p></div>
+<div class="panel hi"><span class="tag">Septuagint</span><h3>“I am the one who is”</h3><p><span class="gr">ἐγώ εἰμι ὁ ὤν</span>. The translator turned the name into a statement about God’s being.</p></div>
+</div>
+<div class="callout"><strong>What this shows.</strong> The Greek gives us an ancient Jewish reading of one of the hardest verses in the Bible. Whether you agree with it or not, it tells you how the verse was understood a few centuries before Christ.</div>
+
+</section>
+<!-- 6 -->
+<section class="stop" data-time="10:00 to 12:00" data-title="Textual criticism" id="s6">
+<p class="eyebrow">Reason two</p>
+<h2>Old manuscripts, older text</h2>
+<hr class="rule"/>
+<p class="lede">Every English Old Testament is built on medieval Hebrew manuscripts. The tradition they preserve is far older than the manuscripts themselves.</p>
+<div class="time">
+<div class="hi"><b>3rd c. BC on</b><span>Septuagint translated, starting with the Pentateuch</span></div>
+<div class="hi"><b>3rd c. BC to 1st c. AD</b><span>Dead Sea Scrolls copied</span></div>
+<div><b>10th c. AD</b><span>Aleppo Codex</span></div>
+<div><b>AD 1008</b><span>Leningrad Codex, the oldest complete Hebrew Bible, the base of modern printed editions</span></div>
+</div>
+<div class="callout"><strong>Don’t confuse the two.</strong> “The Masoretic Text is from about AD 1000” describes our main complete copies, not when the text began. Many Dead Sea Scrolls already carry an early form of the same Hebrew text.</div>
+<p>The Septuagint has “a seat at the table” because it was translated from Hebrew copies more than a thousand years older than those codices.</p>
+
+</section>
+<!-- 6b -->
+<section class="stop" data-time="12:00 to 13:30" data-title="News from Oxford" id="s7">
+<p class="eyebrow">In the news this week</p>
+<h2>About 120 unpublished Septuagint fragments</h2>
+<hr class="rule"/>
+<p class="lede">On November 24, Oxford’s Faculty of Classics announced a four-year project to publish newly identified Christian books from Oxyrhynchus, Egypt.</p>
+<div class="cols3">
+<div class="panel hi"><span class="tag">Septuagint</span><h3>About 120 fragments</h3><p>Greek Old Testament copies from the Roman period and Late Antiquity. The largest group by far.</p></div>
+<div class="panel"><span class="tag">New Testament</span><h3>About 40 fragments</h3><p>Plus about 10 from the Apostolic Fathers and other early Christian writings.</p></div>
+<div class="panel"><span class="tag">Already published</span><h3>About 110 biblical fragments</h3><p>Oxyrhynchus is already one of the richest sources for the early text of the Bible.</p></div>
+</div>
+<div class="quote"><p>“Many of the biblical verses attested were previously unknown from Greek papyri.”</p><cite>Faculty of Classics, University of Oxford, “Christian Books from Oxyrhynchus,” November 24, 2026. Project team at UCL, Oxford and Birmingham, funded by the AHRC, November 2026 to October 2030.</cite></div>
+<div class="ask">Why would a student of the Hebrew Bible care about Greek scraps from Egypt?</div>
+
+</section>
+<!-- 7 -->
+<section class="stop" data-time="13:30 to 14:30" data-title="Depth chart" id="s8">
+<p class="eyebrow">How much weight?</p>
+<h2>The depth chart</h2>
+<hr class="rule"/>
+<p class="lede">Most scholars give the Greek a role. Lanier ranks the witnesses for the Old Testament text like this.</p>
+<div class="depth">
+<div class="tier top"><div class="rank">Top, neck and neck</div><div class="row"><span>Dead Sea Scrolls<small>Biblical copies, Hebrew</small></span><span>Septuagint<small>Greek, the whole Old Testament</small></span></div></div>
+<div class="tier"><div class="rank">Next</div><div class="row"><span>Latin<small>Vulgate</small></span><span>Aramaic Targums</span></div></div>
+<div class="tier"><div class="rank">Further down</div><div class="row"><span>Syriac and later versions</span></div></div>
+</div>
+<div class="cols" style="margin-top:18px">
+<div class="panel"><span class="tag">Both directions</span><h3>Taken seriously, judged honestly</h3><p>Sometimes the Greek may preserve the original reading. Sometimes it clearly does not. Lanier says the scrolls are a mixed bag too.</p></div>
+<div class="panel"><span class="tag">Quantity and quality</span><h3>The Greek covers every book</h3><p>The scrolls are rich for Isaiah and the Psalms but thin elsewhere. The Septuagint wins on quantity; on quality the two are about equal.</p></div>
+</div>
+<p class="small" style="margin-top:12px">A minority view gives the Greek no text-critical role at all and uses the Masoretic Text alone.</p>
+
+</section>
+<!-- 8 -->
+<section class="stop" data-time="14:30 to 17:30" data-title="Isaiah 53:11" id="s9">
+<p class="eyebrow">Case one · The scrolls and the Greek agree</p>
+<h2>Isaiah 53:11: does the Servant see light?</h2>
+<hr class="rule"/>
+<div class="wit">
+<div class="panel"><span class="tag">Masoretic Text</span><p class="says">“he shall see <span class="gap">…</span> and be satisfied”</p><p class="who">The medieval Hebrew. No word for “light.”</p></div>
+<div class="panel hi"><span class="tag">Dead Sea Scrolls</span><p class="says">“he shall see <mark>light</mark> and be satisfied”</p><p class="who">1QIsa<sup>a</sup>, 1QIsa<sup>b</sup>, 4QIsa<sup>d</sup></p></div>
+<div class="panel hi"><span class="tag">Septuagint</span><p class="says">“to show him <mark>light</mark>”</p><p class="who">Old Greek</p></div>
+</div>
+<div class="cols">
+<div class="panel"><span class="tag">Translations that add “light”</span><h3>NIV, CSB, NRSV</h3><p>They follow the scrolls and the Greek.</p></div>
+<div class="panel"><span class="tag">Translation that keeps the Hebrew</span><h3>ESV</h3><p>Footnote: “Masoretic Text; Dead Sea Scroll <i>he shall see light</i>.”</p></div>
+</div>
+<div class="ask">Three Hebrew scrolls and the Greek agree against the medieval Hebrew. How much should that count?</div>
+
+</section>
+<!-- 9 -->
+<section class="stop" data-time="17:30 to 20:30" data-title="Goliath" id="s10">
+<p class="eyebrow">Case two · Agreement is not automatic</p>
+<h2>1 Samuel 17:4: how tall was Goliath?</h2>
+<hr class="rule"/>
+<div class="wit">
+<div class="panel"><span class="tag">Masoretic Text</span><p class="says"><mark>Six</mark> cubits and a span</p><p class="who">About 9 feet 9 inches</p></div>
+<div class="panel hi"><span class="tag">Dead Sea Scroll</span><p class="says"><mark>Four</mark> cubits and a span</p><p class="who">4QSam<sup>a</sup>, about 6 feet 9 inches</p></div>
+<div class="panel hi"><span class="tag">Septuagint and Josephus</span><p class="says"><mark>Four</mark> cubits and a span</p><p class="who">Greek copies B and L; Josephus, <i>Antiquities</i> 6.171</p></div>
+</div>
+<div class="cols">
+<div class="panel"><span class="tag">ESV</span><h3>Keeps “six”</h3><p>Footnote: “Hebrew; Septuagint, Dead Sea Scroll and Josephus <i>four</i>.”</p></div>
+<div class="quote" style="margin:0"><p>“The nine-nine Goliath is probably more likely original.”</p><cite>Peter Gurry and John Meade, “How Tall Was Goliath? A Textual Dilemma,” Crossway (2022). They grant the shorter Goliath has “the earlier and perhaps better external evidence.”</cite></div>
+</div>
+<div class="ask">Why might a scribe shrink Goliath? Read 1 Samuel 9:2.</div>
+
+</section>
+<!-- 10 -->
+<section class="stop" data-time="20:30 to 23:30" data-title="Deuteronomy 32:8" id="s11">
+<p class="eyebrow">Case three · The translation follows the Greek</p>
+<h2>Deuteronomy 32:8: sons of Israel, or sons of God?</h2>
+<hr class="rule"/>
+<p class="lede">“When the Most High gave to the nations their inheritance… he fixed the borders of the peoples according to the number of the…”</p>
+<div class="wit">
+<div class="panel"><span class="tag">Masoretic Text</span><p class="says">“sons of <mark>Israel</mark>”</p><p class="who">The medieval Hebrew</p></div>
+<div class="panel hi"><span class="tag">Dead Sea Scroll</span><p class="says">“sons of <mark>God</mark>”</p><p class="who">4QDeut<sup>j</sup></p></div>
+<div class="panel hi"><span class="tag">Septuagint</span><p class="says">“<mark>angels</mark> of God”</p><p class="who">Most Greek copies; a few read “sons of God”</p></div>
+</div>
+<div class="panel"><span class="tag">ESV</span><h3>Reads “sons of God”</h3><p>Footnote: “Compare Dead Sea Scroll, Septuagint; Masoretic Text <i>sons of Israel</i>.” Here a conservative translation leaves the Masoretic Text.</p></div>
+<div class="ask">Is “angels of God” a different Hebrew text, or the translator explaining “sons of God”?</div>
+
+</section>
+<!-- 11 -->
+<section class="stop" data-time="23:30 to 25:00" data-title="A mixed bag" id="s12">
+<p class="eyebrow">Case four · When the Greek is not the better text</p>
+<h2>Methuselah and the flood</h2>
+<hr class="rule"/>
+<p class="lede">The Greek gives different ages in Genesis 5. In the most common Greek numbers, Methuselah lives on after the flood.</p>
+<div class="cols">
+<div class="panel"><span class="tag">Hebrew numbers</span><h3>He dies in the year of the flood</h3><p>Methuselah is 969 when he dies, the year the flood comes. No problem with the story.</p></div>
+<div class="panel hi"><span class="tag">Common Greek numbers</span><h3>He outlives it by 14 years</h3><p>Yet only eight people were on the ark. Augustine already noticed this in <i>City of God</i> 15.11.</p></div>
+</div>
+<div class="callout"><strong>The lesson.</strong> The Greek can be old and still be wrong in a given place. That is why Lanier says to read it “with a critical eye,” like any commentary or manuscript.</div>
+
+</section>
+<!-- 12 -->
+<section class="stop" data-time="25:00 to 29:00" data-title="Try it" id="s13">
+<p class="eyebrow">Follow-up exercise</p>
+<h2>Commentary or text?</h2>
+<hr class="rule"/>
+<p class="lede">When the Greek differs, ask whether it shows a different Hebrew text or the translator’s interpretation. The test: does any Hebrew witness agree with the Greek?</p>
+<div class="case" id="c1"><p><b>Genesis 1:2.</b> The Greek says the earth was “invisible.” No Hebrew copy reads differently from <i>tohu</i>.</p><button aria-expanded="false" data-case="c1" type="button">Show answer</button><div class="ans"><p><b>Commentary.</b> Same Hebrew word, interpreted by the translator.</p></div></div>
+<div class="case" id="c2"><p><b>Isaiah 53:11.</b> The Greek has “light,” and three Hebrew scrolls from Qumran have it too.</p><button aria-expanded="false" data-case="c2" type="button">Show answer</button><div class="ans"><p><b>Text.</b> Hebrew copies agree with the Greek, so the word was in the Hebrew the translator used.</p></div></div>
+<div class="case" id="c3"><p><b>Genesis 4:8.</b> In the Masoretic Text, Cain speaks to Abel but no words follow. The Greek and the Samaritan Pentateuch (a Hebrew text) add “Let us go out to the field.”</p><button aria-expanded="false" data-case="c3" type="button">Show answer</button><div class="ans"><p><b>Text.</b> A Hebrew witness agrees with the Greek. The NIV prints the words and footnotes that the Masoretic Text lacks them.</p></div></div>
+<div class="case" id="c4"><p><b>Exodus 3:14.</b> The Greek turns “I am who I am” into “I am the one who is.”</p><button aria-expanded="false" data-case="c4" type="button">Show answer</button><div class="ans"><p><b>Commentary.</b> No different Hebrew is needed. The translator is explaining the name.</p></div></div>
+<div class="callout"><strong>Footnote hunt.</strong> Open your own Bible to Isaiah 53:11, 1 Samuel 17:4, Deuteronomy 32:8 and Genesis 4:8. What does your translation print, and what do its footnotes say?</div>
+
+</section>
+<!-- 13 -->
+<section class="stop" data-time="29:00 to 30:00" data-title="Next week" id="s14">
+<p class="eyebrow">The “0.5” and next week</p>
+<h2>Read a familiar passage in Greek</h2>
+<hr class="rule"/>
+<p class="lede">Lanier’s bonus reason: reading the creation account, Psalm 23 or the suffering Servant in Greek “defamiliarizes” it, and you start noticing things.</p>
+<div class="cols">
+<div class="panel"><span class="tag">This week</span><h3>Do the footnote hunt</h3><p>Finish the four cases and check your own Bible’s footnotes.</p></div>
+<div class="panel hi"><span class="tag">Next Monday · Module 6</span><h3>The Septuagint and the New Testament</h3><p>Preview: Hebrews 1:6, “Let all God’s angels worship him,” quotes Deuteronomy 32:43 in a form close to the Greek, not our Hebrew.</p></div>
+</div>
+
+</section>
+
+</main>
+<div aria-label="Slide navigation" class="anav"><button id="a-prev" type="button">Back</button><button id="a-next" type="button">Next</button></div>
+<footer>
+<p><b>Sources checked for this page.</b></p>
+<ul>
+<li>Greg Lanier, Module 5 lecture (interview with Stephen Hackett), for the two reasons, the “0.5,” Genesis 1:2 and the depth chart.</li>
+<li>Gregory R. Lanier and William A. Ross, <i>The Septuagint: What It Is and Why It Matters</i> (Crossway), Chapter 5.</li>
+<li>Robert J. V. Hiebert, “Genesis,” and Larry J. Perkins, “Exodus,” in <i>A New English Translation of the Septuagint</i> (Oxford University Press, 2007), for the English of the Greek at Genesis 1:2 and Exodus 3:14.</li>
+<li>John Meade, “He Will See Light in Isaiah 53:11,” Evangelical Textual Criticism (April 10, 2020), for the scroll and Greek evidence.</li>
+<li>Peter J. Gurry and John D. Meade, “How Tall Was Goliath? A Textual Dilemma,” Crossway (October 24, 2022), adapted from <i>Scribes and Scripture</i>.</li>
+<li>Biblical Archaeology Society, sidebar “Deuteronomy 32:8,” summarizing Ronald Hendel.</li>
+<li>Augustine, <i>City of God</i> 15.11, on Methuselah and the flood.</li>
+<li>ESV footnotes at Deuteronomy 32:8, 1 Samuel 17:4 and Isaiah 53:11; NIV footnote at Genesis 4:8.</li>
+<li>Faculty of Classics, University of Oxford, “Christian Books from Oxyrhynchus” (November 24, 2026), classics.ox.ac.uk.</li>
+<li>“Leningrad Codex,” Wikipedia, for the AD 1008 date and its use in printed editions.</li>
+</ul>
+</footer>
+<script>
+(function(){
+  var body=document.body;
+  var stops=[].slice.call(document.querySelectorAll('.stop'));
+  var idx=0;
+
+  // exercise reveals (all views)
+  [].forEach.call(document.querySelectorAll('.case button'),function(b){
+    b.addEventListener('click',function(){
+      var box=document.getElementById(b.getAttribute('data-case'));
+      var open=box.classList.toggle('open');
+      b.textContent=open?'Hide answer':'Show answer';
+      b.setAttribute('aria-expanded',String(open));
+    });
+  });
+
+  if(body.getAttribute('data-mode')==='guide') return;
+
+  var isNotes=false;
+  if(isNotes){ body.setAttribute('data-mode','notes'); document.title='Presenter notes · Module 5'; }
+  var other=null; // window reference to the paired window
+  var bc=null; try{ bc=new BroadcastChannel('lxx-m5-room'); }catch(e){}
+
+  function show(i,from){
+    i=Math.max(0,Math.min(stops.length-1,i));
+    stops[idx].classList.remove('active'); idx=i; stops[idx].classList.add('active');
+    if(isNotes) renderBar();
+    if(!from) send({t:'go',i:idx});
+    window.scrollTo(0,0);
+  }
+  function send(m){
+    try{ if(other && !other.closed) other.postMessage({lxxm5:m},'*'); }catch(e){}
+    try{ if(bc) bc.postMessage(m); }catch(e){}
+  }
+  function recv(m){
+    if(!m) return;
+    if(m.t==='go' && m.i!==idx) show(m.i,true);
+    if(m.t==='hello'){ if(!isNotes) send({t:'go',i:idx}); }
+    if(m.t==='case'){ var b=document.querySelector('.case button[data-case="'+m.id+'"]'); var box=document.getElementById(m.id); if(b&&box&&box.classList.contains('open')!==m.open) b.click(); }
+    if(isNotes) setConn(true);
+  }
+  window.addEventListener('message',function(e){ if(e.data&&e.data.lxxm5){ if(!other) other=e.source; recv(e.data.lxxm5); } });
+  if(bc) bc.onmessage=function(e){ recv(e.data); };
+
+  // mirror answer reveals from audience to notes and back
+  [].forEach.call(document.querySelectorAll('.case button'),function(b){
+    b.addEventListener('click',function(ev){ if(ev.isTrusted){ var id=b.getAttribute('data-case'); send({t:'case',id:id,open:document.getElementById(id).classList.contains('open')}); } });
+  });
+
+  document.addEventListener('keydown',function(e){
+    if(e.target && /TEXTAREA|INPUT/.test(e.target.tagName)) return;
+    if(e.key==='ArrowRight'||e.key==='PageDown'||e.key===' '){ e.preventDefault(); show(idx+1); }
+    if(e.key==='ArrowLeft'||e.key==='PageUp'){ e.preventDefault(); show(idx-1); }
+  });
+
+  if(!isNotes){
+    var ob=document.getElementById('btn-open');
+    // hide the button on the shared screen once the notes window is open; bring it back if notes close
+    function syncBtn(){ if(ob) ob.hidden = !!(other && !other.closed); }
+    if(ob) ob.addEventListener('click',function(){
+      var u=location.href.split('#')[0]+'#notes';
+      other=window.open(u,'lxxm5notes','width=900,height=820');
+      syncBtn();
+      setTimeout(function(){ send({t:'go',i:idx}); },600);
+    });
+    window.addEventListener('message',function(){ syncBtn(); });
+    setInterval(syncBtn,1000);
+    document.getElementById('a-prev').addEventListener('click',function(){ show(idx-1); });
+    document.getElementById('a-next').addEventListener('click',function(){ show(idx+1); });
+    return;
+  }
+
+  // notes window
+  if(window.opener){ other=window.opener; }
+  var dots=document.getElementById('dots');
+  stops.forEach(function(s,i){
+    var b=document.createElement('button'); b.type='button'; b.textContent=String(i+1);
+    b.title=s.getAttribute('data-title')+' · '+s.getAttribute('data-time');
+    b.addEventListener('click',function(){ show(i); }); dots.appendChild(b);
+  });
+  document.getElementById('btn-prev').addEventListener('click',function(){ show(idx-1); });
+  document.getElementById('btn-next').addEventListener('click',function(){ show(idx+1); });
+  function renderBar(){
+    [].forEach.call(dots.children,function(b,i){ if(i===idx) b.setAttribute('aria-current','step'); else b.removeAttribute('aria-current'); });
+    document.getElementById('btn-prev').disabled=idx===0;
+    document.getElementById('btn-next').disabled=idx===stops.length-1;
+    var n=stops[idx+1];
+    document.getElementById('nextup').innerHTML='Stop '+(idx+1)+' of '+stops.length+' · target '+stops[idx].getAttribute('data-time')+(n?' · Next: <strong>'+n.getAttribute('data-title')+'</strong>':' · Last stop');
+    paintTimer();
+  }
+  var conn=document.getElementById('conn');
+  function setConn(ok){ conn.className='conn'+(ok?' ok':''); conn.textContent=ok?'Audience window connected':'Audience window not connected'; }
+
+  // countdown with pace check
+  var total=30*60, left=total, running=false, tick=null;
+  var tl=document.getElementById('tleft'), tb=document.getElementById('btn-timer');
+  function startSec(s){ var m=s.getAttribute('data-time').split(' to ')[1].split(':'); return (+m[0])*60+(+m[1]); }
+  function paintTimer(){
+    var a=Math.abs(left), mm=Math.floor(a/60), ss=a%60;
+    tl.textContent=(left<0?'-':'')+mm+':'+(ss<10?'0':'')+ss;
+    var elapsed=total-left, target=startSec(stops[idx]);
+    tl.classList.toggle('late', left<0 || (running && elapsed>target+30));
+  }
+  tb.addEventListener('click',function(){
+    running=!running; tb.textContent=running?'Pause':'Start';
+    if(running){ tick=setInterval(function(){ left--; paintTimer(); },1000); } else clearInterval(tick);
+  });
+  document.getElementById('btn-reset').addEventListener('click',function(){ clearInterval(tick); running=false; tb.textContent='Start'; left=total; paintTimer(); });
+
+  renderBar(); setConn(false);
+  send({t:'hello'});
+
+})();
+</script>
+</body>
+</html>
