@@ -3,23 +3,81 @@
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
-<meta name="robots" content="noindex">
-<title>LXX and New Testament interest | Biblical Studies and Reviews</title>
+<title>LXX and New Testament in one volume? | Biblical Studies and Reviews</title>
+<meta name="description" content="Would you be interested in a combined Septuagint and Greek New Testament from Biblical Studies and Reviews? Add your email to the interest list.">
+<link rel="canonical" href="https://excavatingthetext.com/lxx-nt-interest.html">
+<meta property="og:type" content="website">
+<meta property="og:url" content="https://excavatingthetext.com/lxx-nt-interest.html">
+<meta property="og:title" content="LXX and New Testament in one volume?">
+<meta property="og:description" content="Just dreaming right now. If 500 people are interested, I might try to tackle it.">
+<meta property="og:image" content="https://excavatingthetext.com/assets/greek-new-testament-hardbound-photo.jpg">
 <style>
   body{margin:0;background:#e9dfca;color:#29221b;font-family:'EB Garamond',Georgia,serif;font-size:20px;line-height:1.65;}
-  main{max-width:620px;margin:12vh auto;padding:40px 36px;background:#faf3e5;border:1px solid #c2ad85;border-radius:6px;box-shadow:0 12px 32px rgba(60,43,23,.11);}
-  h1{font-size:32px;line-height:1.2;margin:0 0 18px 0;color:#6e3929;}
+  main{max-width:640px;margin:8vh auto;padding:40px 36px;background:#faf3e5;border:1px solid #c2ad85;border-radius:6px;box-shadow:0 12px 32px rgba(60,43,23,.11);}
+  .kicker{font-family:'Source Sans 3',Arial,sans-serif;font-size:13px;font-weight:700;letter-spacing:2px;text-transform:uppercase;color:#7d6430;margin:0 0 10px 0;}
+  h1{font-size:34px;line-height:1.15;margin:0 0 18px 0;color:#6e3929;}
   p{margin:0 0 16px 0;}
+  form{display:flex;flex-wrap:wrap;gap:10px;margin:22px 0 8px 0;}
+  input[type=email]{flex:1 1 260px;font-size:18px;padding:12px 14px;border:1px solid #c2ad85;border-radius:4px;background:#fff;}
+  button{font-family:'Source Sans 3',Arial,sans-serif;font-size:17px;font-weight:700;padding:12px 22px;border:0;border-radius:4px;background:#385168;color:#fff;cursor:pointer;}
+  button:disabled{opacity:.6;cursor:default;}
+  .fine{font-size:15px;color:#5e5140;}
   a{color:#385168;}
 </style>
 </head>
 <body>
 <main>
-<h1>Thank you, you're counted!</h1>
-<p>Your click has been added to the list of people interested in a combined LXX and New Testament.</p>
-<p>I'm just dreaming right now and not promising anything. If enough of you are interested, I might try to tackle it.</p>
+<p class="kicker">Biblical Studies and Reviews</p>
+<h1>Would you want the LXX and New Testament in one volume?</h1>
+<p>I'm just dreaming right now and not promising anything, only considering it. But I'd like to gauge interest in a combined Septuagint and Greek New Testament.</p>
+<p><b>If 500 people say they'd be interested, I might try to tackle it.</b> Add your email below to be counted.</p>
+<noscript><p>JavaScript is needed for this form. Email <a href="mailto:stephen.hackett@outlook.com">stephen.hackett@outlook.com</a> and I'll count you.</p></noscript>
+<form id="lxx-nt-form" action="#" method="post">
+  <input type="email" name="email" id="lxx-nt-email" aria-label="Email address" placeholder="you@example.com" required autocomplete="email" maxlength="254">
+  <button type="submit">Count me in</button>
+</form>
+<p id="lxx-nt-status" role="status" class="fine"></p>
+<p class="fine">This doesn't reserve or charge anything. It only tells me you'd be interested.</p>
 <p>Blessings,<br>Stephen</p>
-<p><a href="https://excavatingthetext.com/">Back to excavatingthetext.com</a></p>
+<p class="fine"><a href="/">excavatingthetext.com</a> &middot; <a href="/hardbound-gnt.html">Hardbound Greek New Testament</a></p>
 </main>
+<script>
+(function () {
+  var form = document.getElementById("lxx-nt-form");
+  var status = document.getElementById("lxx-nt-status");
+  var emailInput = document.getElementById("lxx-nt-email");
+  var fallback = "Couldn’t add you just now. Please try again, or email stephen.hackett@outlook.com and I’ll count you.";
+  form.addEventListener("submit", async function (e) {
+    e.preventDefault();
+    var button = form.querySelector("button");
+    var email = (emailInput.value || "").trim();
+    if (!email) return;
+    button.disabled = true;
+    status.style.color = "#5e5140";
+    status.textContent = "Adding you…";
+    try {
+      var res = await fetch("https://classroom.excavatingthetext.com/api/lxx-nt-interest", {
+        method: "POST",
+        headers: { "Content-Type": "application/json" },
+        body: JSON.stringify({ email: email })
+      });
+      var data = {};
+      try { data = await res.json(); } catch (_) {}
+      if (!res.ok || !data.ok) {
+        var apiMsg = (data && data.error) ? String(data.error) : "";
+        if (/valid email|too many requests/i.test(apiMsg)) throw new Error(apiMsg);
+        throw new Error(fallback);
+      }
+      form.hidden = true;
+      status.style.color = "#29221b";
+      status.textContent = "Thank you, you’re counted!";
+    } catch (err) {
+      status.style.color = "#6e3929";
+      status.textContent = (err && err.message) ? err.message : fallback;
+      button.disabled = false;
+    }
+  });
+})();
+</script>
 </body>
 </html>
