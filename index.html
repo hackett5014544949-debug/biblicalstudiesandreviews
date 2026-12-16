@@ -206,6 +206,19 @@ section.course-feature::before{content:'';position:absolute;left:-10%;bottom:-45
 .gnt-feature .meta{color:var(--cyan);}
 .gnt-feature p{color:var(--on-dark)!important;font-size:17px;margin:0 0 16px!important;}
 .gnt-feature .btn-row{margin-top:28px;}
+/* GNT reader reviews strip */
+.gnt-reviews{margin-top:28px;}
+.gnt-reviews-head{display:flex;align-items:baseline;justify-content:space-between;gap:16px;flex-wrap:wrap;margin-bottom:18px;}
+.gnt-reviews-head h3{font-size:24px;}
+.gnt-reviews-head a{font-size:15px;font-weight:800;text-decoration:none;}
+.gnt-reviews-grid{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:20px;}
+.review-card{margin:0;display:flex;flex-direction:column;background:var(--card);border:1px solid var(--line);border-left:3px solid #f5b301;border-radius:0 var(--r) var(--r) 0;padding:22px 24px;}
+.review-card .stars{color:#e0a100;font-size:20px;letter-spacing:.12em;line-height:1;margin-bottom:12px;}
+.review-card .stars.none{color:var(--ink-faint);font-size:12px;font-weight:800;letter-spacing:.12em;text-transform:uppercase;line-height:20px;}
+.review-card blockquote{margin:0 0 14px;flex:1;}
+.review-card blockquote p{margin:0;font-size:17px;font-style:italic;line-height:1.55;color:var(--ink);}
+.review-card figcaption{font-size:13px;font-weight:800;letter-spacing:.08em;text-transform:uppercase;color:var(--ink-faint);}
+.gnt-reviews-more{display:none;margin-top:18px;}
 
 /* App */
 .app-grid{display:grid;grid-template-columns:minmax(0,1.1fr) minmax(0,.9fr);gap:28px;align-items:stretch;}
@@ -277,6 +290,9 @@ footer a:hover{color:var(--cyan);}
   .blog-post:first-child{margin-bottom:12px;}
   .blog-post:nth-child(2){padding-top:24px;}
   .resource-card.gnt-feature{grid-template-columns:1fr;}
+  .gnt-reviews-grid{grid-template-columns:1fr;gap:14px;}
+  .gnt-reviews-more{display:flex;}
+  .gnt-reviews-more .btn{width:100%;}
   .gnt-feature .gnt-mockup-link{min-height:0;aspect-ratio:4/5;}
   .app-grid{grid-template-columns:1fr;}
   .newsletter-box{grid-template-columns:1fr;}
@@ -367,6 +383,30 @@ footer a:hover{color:var(--cyan);}
 <a class="btn ghost" href="/gnt-edition-picker.html">Compare editions →</a>
 </div>
 </div>
+</div>
+<div class="gnt-reviews" aria-labelledby="gnt-reviews-title">
+<div class="gnt-reviews-head">
+<h3 id="gnt-reviews-title">What readers are saying</h3>
+<a href="/gnt-reviews.html">Read more reviews →</a>
+</div>
+<div class="gnt-reviews-grid">
+<figure class="review-card">
+<div aria-label="5 out of 5 stars" class="stars" role="img"><span aria-hidden="true">★★★★★</span></div>
+<blockquote><p>“Excellent... 5 star product. It is beautifully bound, the type setting is easy on older eyes and the whole work is inviting and begging to be opened and read.”</p></blockquote>
+<figcaption>Allen from North Carolina</figcaption>
+</figure>
+<figure class="review-card">
+<div class="stars none">Buyer review</div>
+<blockquote><p>“The apparatus is simpler, more practical and clear for my purposes than NA or UBS.”</p></blockquote>
+<figcaption>John from Minnesota</figcaption>
+</figure>
+<figure class="review-card">
+<div aria-label="5 out of 5 stars" class="stars" role="img"><span aria-hidden="true">★★★★★</span></div>
+<blockquote><p>“I would give it a 5. The text is large and readable... I really liked your explanation of the textual sources in the beginning too.”</p></blockquote>
+<figcaption>Rick from Illinois</figcaption>
+</figure>
+</div>
+<div class="gnt-reviews-more"><a class="btn ghost" href="/gnt-reviews.html">Read more reviews →</a></div>
 </div>
 </div>
 </div>
