@@ -149,6 +149,17 @@ section.course-feature::before{content:'';position:absolute;left:-10%;bottom:-45
 .course-feature .course-price p + p{margin-top:20px;padding-top:20px;border-top:1px solid #262d33;}
 .course-feature .course-price p:nth-child(-n+2) strong:first-child{display:block;color:#fff;font-size:34px;font-weight:900;letter-spacing:-.04em;line-height:1.1;margin-bottom:6px;}
 .course-feature .course-price p:last-child{color:var(--on-dark-soft)!important;font-size:15px!important;}
+.course-reviews{margin-top:56px;}
+.course-reviews-head{display:flex;align-items:baseline;justify-content:space-between;gap:16px;flex-wrap:wrap;margin-bottom:18px;}
+.course-reviews-head h3{font-size:24px;color:#fff;margin:0;}
+.course-reviews-head a{color:var(--cyan);font-size:15px;font-weight:800;text-decoration:none;}
+.course-reviews-grid{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:20px;}
+.course-review{margin:0;display:flex;flex-direction:column;padding:20px 22px;border-left:3px solid #f5b301;background:rgba(255,255,255,.05);border-radius:0 var(--r) var(--r) 0;}
+.course-review .stars{color:#f5b301;font-size:20px;letter-spacing:.12em;line-height:1;margin-bottom:12px;}
+.course-review blockquote{margin:0 0 14px;flex:1;}
+.course-review blockquote p{margin:0;font-size:17px;font-style:italic;line-height:1.55;color:#fff;}
+.course-review figcaption{font-size:13px;font-weight:800;letter-spacing:.08em;text-transform:uppercase;color:var(--on-dark-soft);}
+@media (max-width:900px){.course-reviews-grid{grid-template-columns:1fr;gap:14px;}}
 .sept-app{margin-top:72px;padding:36px 40px;background:var(--panel);border:1px solid #2a3238;border-left:5px solid var(--cyan);border-radius:var(--r);display:flex;flex-wrap:wrap;align-items:center;justify-content:space-between;gap:28px;}
 .sept-app > div:first-child{flex:1 1 420px;}
 .sept-app .course-kicker{margin-bottom:10px;}
@@ -444,6 +455,17 @@ footer a:hover{color:var(--cyan);}
 <p><strong>$49 once</strong> for the standalone course</p>
 <p><strong>or $7.99/month</strong> through the YouTube <strong>Course Taker</strong> tier</p>
 <p>Both options include the complete course and live calls.</p>
+</div>
+</div>
+<div class="course-reviews" aria-labelledby="course-reviews-title">
+<div class="course-reviews-head">
+<h3 id="course-reviews-title">What students are saying</h3>
+<a href="/courses/#reviews">Read all reviews →</a>
+</div>
+<div class="course-reviews-grid">
+<figure class="course-review"><div aria-label="5 out of 5 stars" class="stars" role="img"><span aria-hidden="true">★★★★★</span></div><blockquote><p>&ldquo;The Foundations of the Septuagint course is thoroughly enlightening and engaging, and I came away with a wealth of knowledge. Stephen is an excellent teacher, and I especially loved his Zoom calls!&rdquo;</p></blockquote><figcaption>Allison from California</figcaption></figure>
+<figure class="course-review"><div aria-label="5 out of 5 stars" class="stars" role="img"><span aria-hidden="true">★★★★★</span></div><blockquote><p>&ldquo;If you are interested in the Greek translations used by early Christians, this is an excellent course. It is informative and Stephen does a wonderful job of keeping it moving while taking time to answer questions.&rdquo;</p></blockquote><figcaption>Don from British Columbia, Canada</figcaption></figure>
+<figure class="course-review"><div aria-label="5 out of 5 stars" class="stars" role="img"><span aria-hidden="true">★★★★★</span></div><blockquote><p>&ldquo;Thinking about taking this course? Stop thinking about it and do it. You will not regret it. It will feed your heart, mind, and soul.&rdquo;</p></blockquote><figcaption>Allen from North Carolina</figcaption></figure>
 </div>
 </div>
 <div class="sept-app">
