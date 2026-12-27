@@ -4,13 +4,13 @@
 <meta charset="utf-8"/>
 <meta content="width=device-width, initial-scale=1.0" name="viewport"/>
 <title>Links from the videos — Biblical Studies and Reviews</title>
-<meta content="Everything I mention in my videos, in one place: the hardbound Greek New Testament waitlist, the free text, the Biblical Greek class, the Greek Bible interest list and the Septuagint course." name="description"/>
+<meta content="Everything I mention in my videos, in one place: the Greek Bible interest list, the hardbound Greek New Testament waitlist, Biblical Greek classes, the free text and the Septuagint course." name="description"/>
 <meta content="#050505" name="theme-color"/>
 <link href="https://excavatingthetext.com/links/" rel="canonical"/>
 <meta content="website" property="og:type"/>
 <meta content="https://excavatingthetext.com/links/" property="og:url"/>
 <meta content="Links from the videos" property="og:title"/>
-<meta content="Everything I mention in my videos, in one place: the hardbound Greek New Testament waitlist, the free text, the Biblical Greek class, the Greek Bible interest list and the Septuagint course." property="og:description"/>
+<meta content="Everything I mention in my videos, in one place: the Greek Bible interest list, the hardbound Greek New Testament waitlist, Biblical Greek classes, the free text and the Septuagint course." property="og:description"/>
 <meta content="https://excavatingthetext.com/assets/greek-new-testament-hardbound-photo.jpg" property="og:image"/>
 <meta content="Biblical Studies and Reviews" property="og:site_name"/>
 <meta content="summary_large_image" name="twitter:card"/>
@@ -73,7 +73,7 @@ header.hero .tagline{color:var(--on-dark);font-size:20px;line-height:1.6;max-wid
 .signup button{flex:1 1 100%;}
 .signup .fineprint{margin:14px 0 0;font-size:13.5px;color:var(--on-dark-soft);}
 .signup .fineprint a,.signup noscript a{color:var(--cyan);}
-#gnt-status{margin:12px 0 0;font-size:16px;font-weight:700;color:#fff;}
+#gnt-status,#lxx-status{margin:12px 0 0;font-size:16px;font-weight:700;color:#fff;}
 /* Footer (same as homepage) */
 footer{background:var(--black);color:var(--on-dark-soft);border-top:1px solid var(--rule-dark);padding:44px 0 56px;font-size:14.5px;}
 .footer-grid{display:flex;align-items:center;justify-content:space-between;gap:24px 40px;flex-wrap:wrap;}
@@ -121,17 +121,31 @@ header.hero h1{font-size:clamp(38px,4.9vw,68px);}
 .split img{width:100%;height:auto;border-radius:var(--r);}
 .lead{font-size:20px;line-height:1.55;}
 .fine{font-size:15px;line-height:1.55;color:var(--ink-faint);margin:18px 0 0;}
-.dark{background:var(--black);color:#fff;}
-.dark p{color:var(--on-dark);}
-.dark .fine{color:var(--on-dark-soft);}
-.date{background:var(--cyan);color:#04141d;border-radius:var(--r);padding:36px 34px;}
-.date strong{display:block;font-size:clamp(40px,5vw,64px);font-weight:900;letter-spacing:-.05em;line-height:1;}
-.date p{color:#04141d;margin:14px 0 0;font-size:18px;line-height:1.5;}
+.paths{display:grid;grid-template-columns:1fr 1fr;gap:24px;margin-top:36px;}
+.path{display:flex;flex-direction:column;border:2px solid var(--line);border-radius:var(--r);padding:32px 30px;}
+.path.live{border-color:var(--cyan);}
+.path h3{font-size:30px;line-height:1.15;}
+.path p{margin:0;}
+.path .sub{margin-top:6px;color:var(--ink-soft);font-size:17px;}
+.path .price{margin-top:22px;font-size:20px;}
+.path .price strong{font-size:56px;font-weight:900;letter-spacing:-.05em;line-height:1;}
+.path .year{color:var(--ink-soft);font-size:17px;}
+.path .when{margin-top:18px;font-weight:700;font-size:18px;line-height:1.45;}
+.path ul{margin:16px 0 28px;padding-left:20px;font-size:17px;line-height:1.5;}
+.path li{margin:7px 0;}
+.path .no{color:var(--ink-faint);}
+.path .btn{margin-top:auto;text-align:center;justify-content:center;}
+@media (max-width:760px){.paths{grid-template-columns:1fr;}.path{padding:26px 22px;}}
 .rows{border-top:1px solid var(--line);margin-top:40px;}
 .row{display:grid;grid-template-columns:minmax(0,1fr) auto;gap:10px 32px;align-items:center;padding:26px 0;border-bottom:1px solid var(--line);}
 .row h3{font-size:24px;line-height:1.2;}
 .row p{margin:6px 0 0;color:var(--ink-soft);font-size:17px;line-height:1.55;max-width:62ch;}
 .row .btn{min-width:210px;}
+.soft{background:var(--card);}
+.soft .path{background:#fff;}
+.signup h3{font-size:28px;color:#fff;margin:0 0 10px;}
+.split .signup{margin-top:28px;}
+.split .book img{box-shadow:none;border-color:var(--line);}
 [hidden]{display:none!important;}
 @media (max-width:900px){.band{padding:64px 0;}.split{grid-template-columns:1fr;gap:36px;}header.hero{padding:44px 0 60px;}.book{max-width:360px;justify-self:start;}}
 @media (max-width:640px){.band{padding:52px 0;}.btn-row .btn{width:100%;}.row{grid-template-columns:1fr;}.row .btn{width:100%;margin-top:8px;}header.hero{padding:32px 0 48px;}}
@@ -141,13 +155,35 @@ header.hero h1{font-size:clamp(38px,4.9vw,68px);}
 <a class="skip-link" href="#main-content">Skip to content</a>
 <div class="site-navigation"><nav aria-label="Main navigation" class="wrap"><a class="nav-brand" href="/">Excavating the Text</a><div class="nav-links"><a href="/videos.html">Videos</a><a href="/greek-nt.html">Greek NT PDFs</a><a href="/gnt/#Matthew/1">Online Greek NT</a><a class="waitlist-link" href="/hardbound-gnt.html#waitlist">Greek NT waitlist</a><a href="/#course">Septuagint</a><a href="/#app">Apps</a><a class="hide-mid" href="/#blog">Blog</a><a class="hide-mid" href="/#newsletter">Newsletter</a><a class="student-link" href="/courses/login/">Student login →</a></div></nav></div>
 <main id="main-content">
-<header class="hero">
+<header class="hero" id="greek-bible">
 <div class="wrap hero-grid">
 <div>
-<h1>The Greek New Testament</h1>
-<p class="tagline"><span data-until="2027-01-08">The last big batch of the hardbound Guardian Press edition is January 7, 2027. Earlier batches sold out fast, so get on the list first.</span><span data-from="2027-01-08" hidden>Earlier batches of the hardbound Guardian Press edition sold out fast. Get on the list to hear about any copies that become available.</span></p>
+<h1>The whole Bible in Greek<span>Septuagint and Greek New Testament in one volume</span></h1>
+<p class="tagline">I&rsquo;m working on it now, and I want to know if you would use it. It is still tentative.</p>
+<div class="signup" id="interest">
+<h2>Tell me you&rsquo;re interested</h2>
+<p>I&rsquo;ll send samples, the planned price and any news. This doesn&rsquo;t reserve a copy or charge you anything.</p>
+<noscript><p>JavaScript is needed for this form. Email <a href="mailto:stephen.hackett@outlook.com?subject=Greek%20Bible%20updates">stephen.hackett@outlook.com</a> and I&rsquo;ll add you.</p></noscript>
+<form id="lxx-form" action="#" method="post">
+<input type="text" name="name" id="lxx-name" aria-label="First name (optional)" placeholder="First name (optional)" autocomplete="given-name" maxlength="100">
+<input type="email" name="email" id="lxx-email" aria-label="Email address" placeholder="you@example.com" required autocomplete="email" maxlength="254">
+<button type="submit">Keep me posted</button>
+</form>
+<p id="lxx-status" role="status"></p>
+<p class="fineprint">Powered by Mailchimp. Unsubscribe anytime. If the form doesn&rsquo;t work, email <a href="mailto:stephen.hackett@outlook.com?subject=Greek%20Bible%20updates">stephen.hackett@outlook.com</a> and I&rsquo;ll add you. <a href="/lxxgnt/">More about this volume</a></p>
+</div>
+</div>
+<figure class="book mock"><img src="/assets/lxx-gnt-mockup-alone-v3.jpg" alt="Mock-up of the planned one-volume Greek Bible in navy cloth with gold lettering" width="1104" height="1424" fetchpriority="high"><figcaption class="fact">A mock-up, not a photo of a finished book.</figcaption></figure>
+</div>
+</header>
+
+<section class="band" id="greek-new-testament">
+<div class="wrap split">
+<div>
+<h2>The hardbound Greek New Testament</h2>
+<p class="lead"><span data-until="2027-01-08">The last big batch of the hardbound Guardian Press edition is January 7, 2027. Earlier batches sold out fast, so get on the list first.</span><span data-from="2027-01-08" hidden>Earlier batches of the hardbound Guardian Press edition sold out fast. Get on the list to hear about any copies that become available.</span></p>
 <div class="signup" id="waitlist">
-<h2>Join the waitlist</h2>
+<h3>Join the waitlist</h3>
 <p>I&rsquo;ll email you when copies are ready to order. Joining doesn&rsquo;t reserve a copy or charge you anything.</p>
 <noscript><p>JavaScript is needed for this form. Email <a href="mailto:stephen.hackett@outlook.com">stephen.hackett@outlook.com</a> and I&rsquo;ll add you.</p></noscript>
 <form id="gnt-form" action="#" method="post">
@@ -158,35 +194,37 @@ header.hero h1{font-size:clamp(38px,4.9vw,68px);}
 <p class="fineprint">If the form doesn&rsquo;t work, email <a href="mailto:stephen.hackett@outlook.com">stephen.hackett@outlook.com</a> and I&rsquo;ll add you. <a href="/hardbound-gnt.html">More about the book</a></p>
 </div>
 </div>
-<figure class="book"><img src="/assets/greek-new-testament-hardbound-photo.jpg?v=20261211" alt="The printed hardbound Greek New Testament, navy cloth with gold foil lettering" width="1200" height="1549" fetchpriority="high"><figcaption class="fact">752 pages, Smyth-sewn, compared with 11 printed editions.</figcaption></figure>
-</div>
-</header>
-
-<section class="band" id="class">
-<div class="wrap split">
-<div>
-<h2>Learn Biblical Greek with me</h2>
-<p class="lead">I&rsquo;m leading a live beginning Greek class at Dr. Darryl Burling&rsquo;s Biblical Mastery Academy.</p>
-<p>You work through <em>Beginning Greek in Small Steps</em> at about one lesson a week, roughly 30 minutes a day, with live calls and practice in the BMA Tutor app. If you would rather go at your own pace, you can start with the app by itself.</p>
-<!-- Affiliate links from the BMA Tutor partner dashboard: tutor.biblicalmastery.academy/partner -->
-<div class="btn-row"><a class="btn" data-bma href="https://tutor.biblicalmastery.academy/cart/gmm?utm_source=biblicalstudiesreviews&amp;utm_medium=referrer&amp;utm_campaign=affiliate&amp;partner=bsr" target="_blank" rel="noopener sponsored">See the live class →</a><a class="btn ghost" data-bma href="https://tutor.biblicalmastery.academy/cart/tutor?utm_source=biblicalstudiesreviews&amp;utm_medium=referrer&amp;utm_campaign=affiliate&amp;partner=bsr" target="_blank" rel="noopener sponsored">Start with BMA Tutor →</a></div>
-<p style="margin-top:18px">Only want the basics? The <a data-bma href="https://tutor.biblicalmastery.academy/cart/bgsc?utm_source=biblicalstudiesreviews&amp;utm_medium=referrer&amp;utm_campaign=affiliate&amp;partner=bsr" target="_blank" rel="noopener sponsored">Basic Greek Skills Course</a> teaches you to pronounce Greek and do word studies well.</p>
-<p class="fine">I teach for Biblical Mastery Academy, and these are affiliate links. I may earn a commission if you join, at no extra cost to you.</p>
-</div>
-<div class="date"><strong><span data-until="2027-01-12">Monday, January 11</span><span data-from="2027-01-12" hidden>Started January 11</span></strong><p><span data-until="2027-01-12">The 2027 class begins. No Greek needed to start.</span><span data-from="2027-01-12" hidden>The 2027 class is underway. Calls are recorded, so you can catch up.</span></p></div>
+<figure class="book"><img src="/assets/greek-new-testament-hardbound-photo.jpg?v=20261211" alt="The printed hardbound Greek New Testament, navy cloth with gold foil lettering" width="1200" height="1549" loading="lazy"><figcaption class="fine">752 pages, Smyth-sewn, compared with 11 printed editions.</figcaption></figure>
 </div>
 </section>
 
-<section class="band dark on-dark" id="greek-bible">
-<div class="wrap split">
-<div>
-<h2>The whole Bible in Greek, in one volume?</h2>
-<p class="lead">I&rsquo;m working on a combined Septuagint and Greek New Testament, and I want to know if you would use it.</p>
-<p>It is still tentative. Add your name to the interest list and I&rsquo;ll send samples, the planned price and any news.</p>
-<div class="btn-row"><a class="btn" href="/lxxgnt/#signup">Tell me you&rsquo;re interested →</a></div>
-<p class="fine">This doesn&rsquo;t reserve a copy or charge you anything.</p>
+<section class="band soft" id="class">
+<div class="wrap">
+<h2>Two ways to learn Greek</h2>
+<p class="lead">Both are at Dr. Darryl Burling&rsquo;s Biblical Mastery Academy, and both use the BMA Tutor app and <em>Beginning Greek in Small Steps</em>. The difference is whether you want live teaching.</p>
+<!-- Affiliate links from the BMA Tutor partner dashboard: tutor.biblicalmastery.academy/partner. Prices checked December 27, 2026 on biblicalmastery.academy/greek/membership and /greek/tutor. -->
+<div class="paths">
+<div class="path live">
+<h3>Learn live with me</h3>
+<p class="sub">Greek Mastery Membership</p>
+<p class="price"><strong>$65</strong> a month</p>
+<p class="year">or $715 a year</p>
+<p class="when"><span data-until="2027-01-12">My class starts Monday, January 11.</span><span data-from="2027-01-12" hidden>My class started January 11. Calls are recorded, so you can catch up.</span></p>
+<ul><li>Live beginning Greek class, no Greek needed to start</li><li>Weekly office hours to ask questions</li><li>Recordings of the calls</li><li>A community of other students</li><li>The full BMA Tutor app for Greek</li></ul>
+<a class="btn" data-bma href="https://tutor.biblicalmastery.academy/cart/gmm?utm_source=biblicalstudiesreviews&amp;utm_medium=referrer&amp;utm_campaign=affiliate&amp;partner=bsr" target="_blank" rel="noopener sponsored">Join the live class →</a>
 </div>
-<figure style="margin:0"><img src="/assets/lxx-gnt-mockup-set-v3.jpg" alt="Mock-up of the planned Greek Bible beside the hardbound Greek New Testament" width="1448" height="1086" loading="lazy"><figcaption class="fine">A mock-up, not a photo of a finished book.</figcaption></figure>
+<div class="path">
+<h3>Learn on your own</h3>
+<p class="sub">Greek Tutor, the app by itself</p>
+<p class="price"><strong>$15</strong> a month</p>
+<p class="year">or $150 a year</p>
+<p class="when">Start any day and go at your own pace.</p>
+<ul><li>All the lessons and exercises</li><li>Vocabulary for the whole Greek New Testament</li><li>Feedback on your translations and parsing</li><li class="no">No live class, office hours or community</li></ul>
+<a class="btn ghost" data-bma href="https://tutor.biblicalmastery.academy/cart/tutor?utm_source=biblicalstudiesreviews&amp;utm_medium=referrer&amp;utm_campaign=affiliate&amp;partner=bsr" target="_blank" rel="noopener sponsored">Start with the app →</a>
+</div>
+</div>
+<p style="margin-top:28px">Only want the basics? The <a data-bma href="https://tutor.biblicalmastery.academy/cart/bgsc?utm_source=biblicalstudiesreviews&amp;utm_medium=referrer&amp;utm_campaign=affiliate&amp;partner=bsr" target="_blank" rel="noopener sponsored">Basic Greek Skills Course</a> teaches you to pronounce Greek and do word studies well.</p>
+<p class="fine">Prices are in US dollars and are set by the academy, so check the total at checkout. I teach for Biblical Mastery Academy, and these are affiliate links. I may earn a commission if you join, at no extra cost to you.</p>
 </div>
 </section>
 
@@ -248,6 +286,43 @@ header.hero h1{font-size:clamp(38px,4.9vw,68px);}
     } catch (err) {
       status.style.color = "#ff8a80";
       status.textContent = err instanceof TypeError ? fallback : err.message;
+      button.disabled = false;
+    }
+  });
+})();
+
+// Same interest list as /lxxgnt/ (Mailchimp, tag 474)
+(function () {
+  var form = document.getElementById("lxx-form");
+  if (!form) return;
+  var status = document.getElementById("lxx-status");
+  var fallback = "Couldn\u2019t sign you up. Please try again, or email stephen.hackett@outlook.com and I\u2019ll add you.";
+  form.addEventListener("submit", async function (e) {
+    e.preventDefault();
+    var button = form.querySelector("button");
+    var email = (document.getElementById("lxx-email").value || "").trim();
+    var name = (document.getElementById("lxx-name").value || "").trim();
+    if (!email) return;
+    button.disabled = true;
+    status.style.color = "var(--on-dark-soft)";
+    status.textContent = "Signing you up\u2026";
+    try {
+      var body = new URLSearchParams();
+      body.set("EMAIL", email);
+      if (name) body.set("FNAME", name);
+      body.set("tags", "474");
+      body.set("b_1b93f0f648a0ee28b86fced7b_c54e302dc7", "");
+      await fetch("https://outlook.us9.list-manage.com/subscribe/post?u=1b93f0f648a0ee28b86fced7b&id=c54e302dc7&f_id=0037c2e1f0", {
+        method: "POST",
+        mode: "no-cors",
+        body: body
+      });
+      form.hidden = true;
+      status.style.color = "#fff";
+      status.textContent = "You\u2019re on the list. I\u2019ll email you when there\u2019s news about the Greek Bible volume.";
+    } catch (err) {
+      status.style.color = "#ff8a80";
+      status.textContent = (err && err.message) ? err.message : fallback;
       button.disabled = false;
     }
   });
